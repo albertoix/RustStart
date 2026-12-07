@@ -8,4 +8,5 @@ Rust 프로그래밍 클라우드 개발 환경 체험
   Public
   Add README 체크
 3. Code  ↓ Codespaces  ↓ Create codespace on main
-4. 
+4. <img width="827" height="467" alt="image" src="https://github.com/user-attachments/assets/2efb44c6-be0f-4935-b310-7c742824c0d2" />
+5. 
